@@ -1,0 +1,31 @@
+{
+  "name": "ls-tick",
+  "direction": "server",
+  "when": "tick n's commands of every member, each with his slot, in the server's order",
+  "body": {
+    "t": "ls_tick",
+    "n": 41,
+    "c": [
+      {
+        "slot": 1,
+        "c": {
+          "type": "walk",
+          "tile": [
+            30,
+            40
+          ]
+        }
+      },
+      {
+        "slot": 0,
+        "c": {
+          "type": "action",
+          "action": {
+            "type": "attackTarget",
+            "targetId": "yama"
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ls-hash.h-too-big",
+  "direction": "client",
+  "why": "h is 32 bits",
+  "expect": {
+    "error": "invalid_message"
+  },
+  "body": {
+    "t": "ls_hash",
+    "n": 40,
+    "h": 4294967296
+  }
+}

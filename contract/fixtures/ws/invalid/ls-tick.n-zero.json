@@ -1,0 +1,10 @@
+{
+  "name": "ls-tick.n-zero",
+  "direction": "server",
+  "why": "the first tick is 1",
+  "body": {
+    "t": "ls_tick",
+    "n": 0,
+    "c": []
+  }
+}

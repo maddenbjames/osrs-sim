@@ -1,0 +1,9 @@
+{
+  "name": "ls-desync",
+  "direction": "server",
+  "when": "the members' hashes of tick n differ",
+  "body": {
+    "t": "ls_desync",
+    "n": 40
+  }
+}

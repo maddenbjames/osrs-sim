@@ -1,0 +1,9 @@
+{
+  "name": "ls-end",
+  "direction": "server",
+  "when": "the run is over (won, lost, every member gone)",
+  "body": {
+    "t": "ls_end",
+    "reason": "abandoned"
+  }
+}

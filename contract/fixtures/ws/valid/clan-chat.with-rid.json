@@ -1,0 +1,10 @@
+{
+  "name": "clan-chat.with-rid",
+  "direction": "client",
+  "when": "rid is optional and echoed in chat_rejected",
+  "body": {
+    "t": "clan_chat",
+    "rid": 11,
+    "text": "gz"
+  }
+}

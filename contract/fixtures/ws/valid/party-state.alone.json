@@ -1,0 +1,16 @@
+{
+  "name": "party-state.alone",
+  "direction": "server",
+  "when": "a party of the host alone, after party_travel",
+  "body": {
+    "t": "party_state",
+    "encounter": "yama_full",
+    "host": 0,
+    "members": [
+      {
+        "slot": 0,
+        "name": "Zezima"
+      }
+    ]
+  }
+}

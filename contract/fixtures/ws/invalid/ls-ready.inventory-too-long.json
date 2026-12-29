@@ -1,0 +1,94 @@
+{
+  "name": "ls-ready.inventory-too-long",
+  "direction": "client",
+  "why": "an inventory holds 28 at most",
+  "expect": {
+    "error": "invalid_message"
+  },
+  "body": {
+    "t": "ls_ready",
+    "loadout": {
+      "start": [
+        30,
+        37
+      ],
+      "base_stats": {
+        "attack": {
+          "current": 99,
+          "max": 99
+        },
+        "strength": {
+          "current": 99,
+          "max": 99
+        },
+        "defence": {
+          "current": 99,
+          "max": 99
+        },
+        "hitpoints": {
+          "current": 99,
+          "max": 99
+        },
+        "ranged": {
+          "current": 99,
+          "max": 99
+        },
+        "magic": {
+          "current": 99,
+          "max": 99
+        },
+        "prayer": {
+          "current": 99,
+          "max": 99
+        },
+        "agility": {
+          "current": 99,
+          "max": 99
+        }
+      },
+      "inventory": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "equipment": {
+        "head": 21018,
+        "weapon": 27275,
+        "body": 21021,
+        "legs": 21024
+      },
+      "combat_supplies": {
+        "spellbook": "standard"
+      },
+      "attack_style_per_category": {
+        "Powered Staff": 0
+      }
+    }
+  }
+}

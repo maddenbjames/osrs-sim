@@ -1,0 +1,9 @@
+{
+  "name": "party-refused.not-found",
+  "direction": "server",
+  "when": "party_join: nobody of that name is online",
+  "body": {
+    "t": "party_refused",
+    "reason": "not_found"
+  }
+}

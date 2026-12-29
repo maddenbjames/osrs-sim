@@ -1,0 +1,9 @@
+{
+  "name": "party-left.slot-too-big",
+  "direction": "server",
+  "why": "slots are 0 to 7",
+  "body": {
+    "t": "party_left",
+    "slot": 8
+  }
+}

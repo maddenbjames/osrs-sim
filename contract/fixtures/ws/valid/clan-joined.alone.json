@@ -1,0 +1,16 @@
+{
+  "name": "clan-joined.alone",
+  "direction": "server",
+  "when": "the only member online",
+  "body": {
+    "t": "clan_joined",
+    "name": "OpenScim",
+    "you": 3,
+    "members": [
+      {
+        "id": 3,
+        "name": "Player-0420"
+      }
+    ]
+  }
+}

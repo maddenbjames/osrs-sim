@@ -1,0 +1,10 @@
+{
+  "name": "ls-hash",
+  "direction": "client",
+  "when": "the sender's state hash after tick n",
+  "body": {
+    "t": "ls_hash",
+    "n": 40,
+    "h": 2882400018
+  }
+}

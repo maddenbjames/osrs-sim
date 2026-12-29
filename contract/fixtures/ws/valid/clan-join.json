@@ -1,0 +1,8 @@
+{
+  "name": "clan-join",
+  "direction": "client",
+  "when": "after every welcome, in the lobby or not: into the site's clan",
+  "body": {
+    "t": "clan_join"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "ls-cmd.unknown-type",
+  "direction": "client",
+  "why": "a command is a walk or an action",
+  "expect": {
+    "error": "invalid_message"
+  },
+  "body": {
+    "t": "ls_cmd",
+    "c": {
+      "type": "teleport",
+      "tile": [
+        1,
+        1
+      ]
+    }
+  }
+}

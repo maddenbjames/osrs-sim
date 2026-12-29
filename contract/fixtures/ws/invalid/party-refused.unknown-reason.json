@@ -1,0 +1,9 @@
+{
+  "name": "party-refused.unknown-reason",
+  "direction": "server",
+  "why": "reason is one of the party refusals",
+  "body": {
+    "t": "party_refused",
+    "reason": "busy"
+  }
+}

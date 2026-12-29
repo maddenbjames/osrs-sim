@@ -1,0 +1,12 @@
+{
+  "name": "ls-cmd.cmds-field",
+  "direction": "client",
+  "why": "the command is c, one per message; cmds is not a field",
+  "expect": {
+    "error": "invalid_message"
+  },
+  "body": {
+    "t": "ls_cmd",
+    "cmds": []
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "party-travel.kind-space",
+  "direction": "client",
+  "why": "encounter is a registry kind: [a-z0-9_]",
+  "expect": {
+    "error": "invalid_message"
+  },
+  "body": {
+    "t": "party_travel",
+    "encounter": "yama full"
+  }
+}

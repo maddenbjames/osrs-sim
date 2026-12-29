@@ -1,0 +1,12 @@
+{
+  "name": "clan-join.extra-field",
+  "direction": "client",
+  "why": "an unknown field",
+  "expect": {
+    "error": "invalid_message"
+  },
+  "body": {
+    "t": "clan_join",
+    "name": "OpenScim"
+  }
+}

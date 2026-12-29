@@ -1,0 +1,8 @@
+{
+  "name": "party-leave",
+  "direction": "client",
+  "when": "the sender leaves his party; the others go on",
+  "body": {
+    "t": "party_leave"
+  }
+}

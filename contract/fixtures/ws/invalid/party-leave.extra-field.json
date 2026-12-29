@@ -1,0 +1,12 @@
+{
+  "name": "party-leave.extra-field",
+  "direction": "client",
+  "why": "party_leave has no fields",
+  "expect": {
+    "error": "invalid_message"
+  },
+  "body": {
+    "t": "party_leave",
+    "slot": 1
+  }
+}

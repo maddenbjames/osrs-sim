@@ -1,0 +1,10 @@
+{
+  "name": "error.clan-full",
+  "direction": "server",
+  "when": "clan_join refused: the clan holds 500 members",
+  "body": {
+    "t": "error",
+    "code": "clan_full",
+    "msg": "The clan is full."
+  }
+}

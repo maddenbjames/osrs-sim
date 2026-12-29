@@ -1,0 +1,15 @@
+{
+  "name": "ls-cmd.action",
+  "direction": "client",
+  "when": "a replay action of the sender's",
+  "body": {
+    "t": "ls_cmd",
+    "c": {
+      "type": "action",
+      "action": {
+        "type": "protectionPrayer",
+        "prayer": "ProtectMagic"
+      }
+    }
+  }
+}

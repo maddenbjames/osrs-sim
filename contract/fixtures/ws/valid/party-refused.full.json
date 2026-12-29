@@ -1,0 +1,9 @@
+{
+  "name": "party-refused.full",
+  "direction": "server",
+  "when": "party_join: the party holds as many as its encounter does",
+  "body": {
+    "t": "party_refused",
+    "reason": "full"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "clan-chat.relayed",
+  "direction": "server",
+  "when": "a clan chat line, to every member, the sender included",
+  "body": {
+    "t": "clan_chat",
+    "id": 7,
+    "name": "Player-0420",
+    "text": "Anyone for Inferno?",
+    "tick": 1240
+  }
+}
