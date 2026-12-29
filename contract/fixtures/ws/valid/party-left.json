@@ -1,0 +1,9 @@
+{
+  "name": "party-left",
+  "direction": "server",
+  "when": "a member left (or his grace ran out); the run goes on with the others",
+  "body": {
+    "t": "party_left",
+    "slot": 1
+  }
+}

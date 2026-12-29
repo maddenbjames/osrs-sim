@@ -1,0 +1,16 @@
+{
+  "name": "party-state.host-not-member",
+  "direction": "server",
+  "why": "the host is one of the members",
+  "body": {
+    "t": "party_state",
+    "encounter": "yama_full",
+    "host": 1,
+    "members": [
+      {
+        "slot": 0,
+        "name": "Zezima"
+      }
+    ]
+  }
+}

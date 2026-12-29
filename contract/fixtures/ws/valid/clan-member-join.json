@@ -1,0 +1,12 @@
+{
+  "name": "clan-member-join",
+  "direction": "server",
+  "when": "someone came online, to every other member",
+  "body": {
+    "t": "clan_member_join",
+    "member": {
+      "id": 31,
+      "name": "Guest-Lumby"
+    }
+  }
+}

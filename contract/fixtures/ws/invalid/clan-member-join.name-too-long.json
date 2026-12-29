@@ -1,0 +1,12 @@
+{
+  "name": "clan-member-join.name-too-long",
+  "direction": "server",
+  "why": "a member name over 24 characters",
+  "body": {
+    "t": "clan_member_join",
+    "member": {
+      "id": 31,
+      "name": "xxxxxxxxxxxxxxxxxxxxxxxxx"
+    }
+  }
+}

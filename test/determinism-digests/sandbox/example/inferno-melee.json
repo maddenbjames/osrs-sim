@@ -1,0 +1,17 @@
+{
+ "ticks": 12,
+ "outcome": "active",
+ "final": "67ae71fd4c04e66caa502ed13337c8eb7fd0c2199954eede46e1be21484bf956",
+ "perTick": "3473cceb7f 7898c2db50 3cd75d9427 e16ffe76c4 74edda3351 317d3c5230 89af3a6fd2 a2a4ec21a0 a76844911f 5bd604e917 a2a137e772 9bb98d2119 837d5ccd04",
+ "unseededRandomCalls": {
+  "setup": 1,
+  "ticks": 0,
+  "rebuild": 1
+ },
+ "replayRebuild": {
+  "frame": 6,
+  "digest": "724954fb183cf3bf",
+  "final": "3536eedbdf6e97bb",
+  "endsLikeLiveRun": true
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "ls-tick.empty",
+  "direction": "server",
+  "when": "a tick nobody sent a command in: still sent, the tick runs",
+  "body": {
+    "t": "ls_tick",
+    "n": 42,
+    "c": []
+  }
+}

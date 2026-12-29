@@ -1,0 +1,24 @@
+{
+  "name": "clan-joined",
+  "direction": "server",
+  "when": "the answer to clan_join: every member, ourselves included, sorted by name",
+  "body": {
+    "t": "clan_joined",
+    "name": "OpenScim",
+    "you": 12,
+    "members": [
+      {
+        "id": 12,
+        "name": "Guest-Lumby"
+      },
+      {
+        "id": 7,
+        "name": "Player-0420"
+      },
+      {
+        "id": 31,
+        "name": "Zezima"
+      }
+    ]
+  }
+}

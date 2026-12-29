@@ -1,0 +1,18 @@
+{
+  "name": "ls-cmd.tile-off-grid",
+  "direction": "client",
+  "why": "a walk's tile is on the 64 x 64 grid",
+  "expect": {
+    "error": "invalid_message"
+  },
+  "body": {
+    "t": "ls_cmd",
+    "c": {
+      "type": "walk",
+      "tile": [
+        64,
+        40
+      ]
+    }
+  }
+}

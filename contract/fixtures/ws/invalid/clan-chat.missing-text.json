@@ -1,0 +1,12 @@
+{
+  "name": "clan-chat.missing-text",
+  "direction": "client",
+  "why": "text is missing",
+  "expect": {
+    "error": "invalid_message"
+  },
+  "body": {
+    "t": "clan_chat",
+    "rid": 4
+  }
+}

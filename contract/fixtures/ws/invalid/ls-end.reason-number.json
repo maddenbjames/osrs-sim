@@ -1,0 +1,9 @@
+{
+  "name": "ls-end.reason-number",
+  "direction": "server",
+  "why": "reason is a word",
+  "body": {
+    "t": "ls_end",
+    "reason": 3
+  }
+}

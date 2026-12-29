@@ -1,0 +1,9 @@
+{
+  "name": "party-refused.in-fight",
+  "direction": "server",
+  "when": "party_join: the party is in a kill; join between kills",
+  "body": {
+    "t": "party_refused",
+    "reason": "in_fight"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "name": "ls-start.seed-too-big",
+  "direction": "server",
+  "why": "seed is 32 bits",
+  "body": {
+    "t": "ls_start",
+    "encounter": "yama_full",
+    "seed": 4294967296,
+    "seeds": {},
+    "slot": 0,
+    "players": [
+      {
+        "slot": 0,
+        "loadout": {
+          "start": [
+            32,
+            37
+          ],
+          "base_stats": {
+            "attack": {
+              "current": 99,
+              "max": 99
+            },
+            "strength": {
+              "current": 99,
+              "max": 99
+            },
+            "defence": {
+              "current": 99,
+              "max": 99
+            },
+            "hitpoints": {
+              "current": 99,
+              "max": 99
+            },
+            "ranged": {
+              "current": 99,
+              "max": 99
+            },
+            "magic": {
+              "current": 99,
+              "max": 99
+            },
+            "prayer": {
+              "current": 99,
+              "max": 99
+            },
+            "agility": {
+              "current": 99,
+              "max": 99
+            }
+          },
+          "inventory": [
+            {
+              "id": 3024,
+              "quantity": 1
+            },
+            null,
+            {
+              "id": 13441,
+              "quantity": 1
+            }
+          ],
+          "equipment": {
+            "head": 21018,
+            "weapon": 27275,
+            "body": 21021,
+            "legs": 21024
+          },
+          "combat_supplies": {
+            "spellbook": "standard"
+          },
+          "attack_style_per_category": {
+            "Powered Staff": 0
+          }
+        }
+      }
+    ],
+    "tick_ms": 600
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "party-travel",
+  "direction": "client",
+  "when": "the sender hosts a party of Yama's whole fight (slot 0)",
+  "body": {
+    "t": "party_travel",
+    "encounter": "yama_full"
+  }
+}

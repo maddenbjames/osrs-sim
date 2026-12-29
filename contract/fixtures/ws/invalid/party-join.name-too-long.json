@@ -1,0 +1,12 @@
+{
+  "name": "party-join.name-too-long",
+  "direction": "client",
+  "why": "a name is 1 to 24 characters",
+  "expect": {
+    "error": "invalid_message"
+  },
+  "body": {
+    "t": "party_join",
+    "name": "xxxxxxxxxxxxxxxxxxxxxxxxx"
+  }
+}

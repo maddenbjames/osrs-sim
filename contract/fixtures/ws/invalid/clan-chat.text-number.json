@@ -1,0 +1,12 @@
+{
+  "name": "clan-chat.text-number",
+  "direction": "client",
+  "why": "text is not a string",
+  "expect": {
+    "error": "invalid_message"
+  },
+  "body": {
+    "t": "clan_chat",
+    "text": 7
+  }
+}

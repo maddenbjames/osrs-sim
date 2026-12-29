@@ -1,0 +1,9 @@
+{
+  "name": "party-join",
+  "direction": "client",
+  "when": "the sender joins the party of the player of this name, as typed",
+  "body": {
+    "t": "party_join",
+    "name": "Zezima"
+  }
+}

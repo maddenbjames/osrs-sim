@@ -1,0 +1,20 @@
+{
+  "name": "ls-tick.bad-command",
+  "direction": "server",
+  "why": "every command is a walk or an action",
+  "body": {
+    "t": "ls_tick",
+    "n": 3,
+    "c": [
+      {
+        "slot": 0,
+        "c": {
+          "type": "walk",
+          "tile": [
+            1
+          ]
+        }
+      }
+    ]
+  }
+}

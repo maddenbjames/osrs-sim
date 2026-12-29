@@ -1,0 +1,9 @@
+{
+  "name": "clan-chat",
+  "direction": "client",
+  "when": "a clan chat line, only after clan_joined",
+  "body": {
+    "t": "clan_chat",
+    "text": "Anyone for Inferno?"
+  }
+}

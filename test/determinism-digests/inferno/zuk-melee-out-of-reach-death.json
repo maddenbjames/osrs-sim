@@ -1,0 +1,17 @@
+{
+ "ticks": 36,
+ "outcome": "dead",
+ "final": "c3b01589ea4cbb827ec092b2452456ae170cc788f14fe59aa78e6e72a7601075",
+ "perTick": "f2fc16ffa6 9bc85bc42f ba61edac68 e16f29fedb 95edb55dd3 e073fb215a 1f105b9a82 7377f33865 2e8d3667a5 16a676ec1f f0f40b6635 928986ed0e e3931a4be6 96d9a010b3 4cf028bd39 f808489a89 70a708ecda 2458c59294 5c662ec33a 33310c785a 1a23157e5d c5f066daf9 1d01a0050d 52833d432b 0fc7574945 22ffec695d e3e8e89c6f 87f234c263 1720e306ed ee658dd016 b13ce38350 2ec77421f3 ea38a8aa2b bef86136b6 68c78a08ce 8d520026b6 0729515092",
+ "unseededRandomCalls": {
+  "setup": 1,
+  "ticks": 0,
+  "rebuild": 1
+ },
+ "replayRebuild": {
+  "frame": 18,
+  "digest": "a0befd9060d3400d",
+  "final": "0e70363df6a25986",
+  "endsLikeLiveRun": false
+ }
+}

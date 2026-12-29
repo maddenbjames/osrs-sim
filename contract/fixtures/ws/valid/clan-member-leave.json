@@ -1,0 +1,9 @@
+{
+  "name": "clan-member-leave",
+  "direction": "server",
+  "when": "someone went offline",
+  "body": {
+    "t": "clan_member_leave",
+    "id": 31
+  }
+}

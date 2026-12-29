@@ -1,0 +1,20 @@
+{
+  "name": "party-state",
+  "direction": "server",
+  "when": "the party after a change: the host and one who joined",
+  "body": {
+    "t": "party_state",
+    "encounter": "yama_full",
+    "host": 0,
+    "members": [
+      {
+        "slot": 0,
+        "name": "Zezima"
+      },
+      {
+        "slot": 1,
+        "name": "Woox"
+      }
+    ]
+  }
+}
